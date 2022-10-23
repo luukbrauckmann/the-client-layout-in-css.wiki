@@ -6,6 +6,40 @@ body {
   justify-content: center;
 }
 ```
+Ik heb om de content in de body een div gezet, zodat ik de achtergrond zwart kon maken en de achtergrond van de div wit.
+```
+body > div {
+  background-color: white;
+}
+
+```
+Elke layout heeft een standaard styling:
+```
+body > div {
+  height: 297mm;
+  width: 210mm;
+  padding: .5rem;
+  display: grid;
+  gap: .5rem;
+}
+body > div * {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: clip;
+}
+header {
+  grid-area: header;
+}
+nav {
+  grid-area: nav;
+}
+main {
+  grid-area: main;
+}
+footer {
+  grid-area: footer;
+}
+```
 
 ![IMG-2374](https://user-images.githubusercontent.com/47314813/197392390-22d7b882-8258-4db1-8c51-942a928f2895.jpg)
 ![IMG-2382](https://user-images.githubusercontent.com/47314813/197392393-18465e25-6654-420b-93c4-9d70d4c9ec7e.jpg)
