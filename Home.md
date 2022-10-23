@@ -41,7 +41,26 @@ footer {
 }
 ```
 
+## Layout 1
+```
+grid-template-columns: .25fr 1fr;
+grid-template-rows:  .25fr 1fr .2fr;
+grid-template-areas:
+  'header header'
+  'nav main'
+  'footer footer';
+```
 ![IMG-2374](https://user-images.githubusercontent.com/47314813/197392390-22d7b882-8258-4db1-8c51-942a928f2895.jpg)
+## Layout 2
+```
+grid-template-columns: 1fr;
+grid-template-rows: .25fr .2fr 1fr .2fr;
+grid-template-areas:
+  'header'
+  'nav'
+  'main'
+  'footer';
+```
 ![IMG-2382](https://user-images.githubusercontent.com/47314813/197392393-18465e25-6654-420b-93c4-9d70d4c9ec7e.jpg)
 ![IMG-2381](https://user-images.githubusercontent.com/47314813/197392394-4f500508-c261-451f-bfea-572366add582.jpg)
 ![IMG-2379](https://user-images.githubusercontent.com/47314813/197392398-f25cb1be-bf39-42f0-803e-8d0fac907640.jpg)
