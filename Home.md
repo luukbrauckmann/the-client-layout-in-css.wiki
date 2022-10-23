@@ -1,3 +1,4 @@
+## Herhaalde styling
 De standaard styling voor de body is:
 ```
 body {
