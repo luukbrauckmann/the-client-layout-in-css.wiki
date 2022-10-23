@@ -14,8 +14,7 @@ body > div {
   background-color: white;
 }
 ```
-Elke layout heeft een standaard styling:
-De grid heeft een het formaat van een A4 en heeft wit ruimte om de grid en tussen de grid items. Ik zorg ervoor dat de tekst niet kan overflowen of het formaat van de grid kan beïnvloeden.
+Elke layout heeft een standaard styling. De grid heeft een het formaat van een A4 en heeft wit ruimte om de grid en tussen de grid items. Ik zorg ervoor dat de tekst niet kan overflowen of het formaat van de grid kan beïnvloeden.
 ```
 body > div {
   height: 297mm;
