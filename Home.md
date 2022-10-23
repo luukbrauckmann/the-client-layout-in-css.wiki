@@ -1,5 +1,6 @@
 ## Herhaalde styling
 De standaard styling voor de body is:
+Hier maak ik de achtergrond zwart en verplaats ik de grid naar het midden door middel van de een flexbox
 ```
 body {
   background-color: black;
@@ -14,6 +15,7 @@ body > div {
 }
 ```
 Elke layout heeft een standaard styling:
+De grid heeft een het formaat van een A4 en heeft wit ruimte om de grid en tussen de grid items. Ik zorg ervoor dat de tekst niet kan overflowen of het formaat van de grid kan beïnvloeden.
 ```
 body > div {
   height: 297mm;
