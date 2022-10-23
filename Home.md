@@ -1,3 +1,12 @@
+De standaard styling voor de body is:
+```
+body {
+background-color: black;
+display: flex;
+justify-content: center;
+}
+```
+
 ![IMG-2374](https://user-images.githubusercontent.com/47314813/197392390-22d7b882-8258-4db1-8c51-942a928f2895.jpg)
 ![IMG-2382](https://user-images.githubusercontent.com/47314813/197392393-18465e25-6654-420b-93c4-9d70d4c9ec7e.jpg)
 ![IMG-2381](https://user-images.githubusercontent.com/47314813/197392394-4f500508-c261-451f-bfea-572366add582.jpg)
