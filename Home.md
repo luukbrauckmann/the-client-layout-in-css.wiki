@@ -1,9 +1,9 @@
 De standaard styling voor de body is:
 ```
 body {
-background-color: black;
-display: flex;
-justify-content: center;
+  background-color: black;
+  display: flex;
+  justify-content: center;
 }
 ```
 
